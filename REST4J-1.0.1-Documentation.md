@@ -24,16 +24,27 @@ Framework integration is provided by include REST4J servlet into projects web.xm
 At the Drawing 1 represented example of using new functional abilities of the framework (since version 1.1.0) this is about @PathParam and @QueryParam. These parameters are comfortable tool for development that may be used in more complicated projects requiring to use parameters into queries.   
 
 `<configuration>`
+
     `<auto-scan packages="com.ua.example.controllers"/>`
+
       `<controller fullClassName="com.ua.as.example.controllers.ExampleController">`
+
         `<query path="/examplePath/{id}" http_methods="GET">`
+
           `<method_name>example</method_name>`
+
              `<parameter paramtype="path">`
+
                  `<name>id</name>`
+
                  `<type>int</type>`
+
              `</parameter>`
+
         `</query>`
+
       `</controller>`
+
 `</configuration>`
 
 **Drawing 2 - Example of configuraion xml file.**
