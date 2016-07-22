@@ -1,0 +1,1 @@
+![](https://cloclo3.datacloudmail.ru/weblink/thumb/xw1/MzP8/jhL8iGjxm/UML_REST4J_1_0_1.jpg)
