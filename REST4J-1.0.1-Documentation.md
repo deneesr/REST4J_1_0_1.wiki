@@ -7,12 +7,19 @@ Framework integration is provided by include REST4J servlet into projects web.xm
 `@Controller`
 
 `public class AnnotatedExampleController {`
+
 `@Path(urlPath = "/exampleMethod/{id}", httpMethods = "GET")`
+
       `public String testMethod(@PathParam(name = "id" int id), @QueryParam(name = "name") String name) {`
+
                   `/some logic`
+
                 `return "test result";`
+
                 `}`
+
 `}`
+
 
 **Drawing 1 - Example of using annotation**
 At the Drawing 1 represented example of using new functional abilities of the framework (since version 1.1.0) this is about @PathParam and @QueryParam. These parameters are comfortable tool for development that may be used in more complicated projects requiring to use parameters into queries.   
