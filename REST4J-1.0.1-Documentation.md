@@ -51,12 +51,19 @@ At the Drawing 1 represented example of using new functional abilities of the fr
 As for web.xml file, so to add framework in your project you have to specify framework's servlet that called "DispatcherManager" and bielongs to package "com.dev2.rest4j" like at example below (see drawing 3). 
 
 `<servlet>`
+
     `<servlet-name>ExampleServlet</servlet-name>`
+
     `<servlet-class>com.dev2.rest4j.DispatcherManager</servlet-class>`
+
 `</servlet>`
+
 `<servlet-mapping>`
+
      `<servlet-name>ExampleServlet</servlet-name>`
+
      `<url-pattern>examplePath/*</url-pattern>`
+
 `</servlet-mapping>`
 
 **Drawing 3 - web.xml parameters.**
