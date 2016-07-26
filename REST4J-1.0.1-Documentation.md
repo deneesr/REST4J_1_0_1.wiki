@@ -8,9 +8,9 @@ Framework integration is provided by include REST4J servlet into projects web.xm
 
 `public class AnnotatedExampleController {`
 
-`@Path(urlPath = "/exampleMethod/{id}", httpMethods = "GET")`
+`@Path(value = "/getTest", methods = {"GET"})`
 
-      `public String testMethod(@PathParam(name = "id" int id), @QueryParam(name = "name") String name) {`
+      `public String getTest(HttpServletRequest request) {`
 
                   `/some logic`
 
