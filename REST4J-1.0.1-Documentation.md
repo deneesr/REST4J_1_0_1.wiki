@@ -30,7 +30,6 @@ At the Drawing 1 represented example of using new functional abilities of the fr
 `}`
 
 **Drawing 2 - Example of configuraion xml file.**
-As for web.xml file, so to add framework in your project you have to specify framework's servlet that called "DispatcherManager" and bielongs to package "com.dev2.rest4j" like at example below (see drawing 3). 
 
 `<configuration>`
 
@@ -59,7 +58,7 @@ As for web.xml file, so to add framework in your project you have to specify fra
 `</configuration>`
 
 **Drawing 3 - web.xml parameters.**
-Follow the instructions above you can add rest4j framework to project.
+Follow the instructions above you can add rest4j framework to project. As for web.xml file, so to add framework in your project you have to specify framework's servlet that called "DispatcherManager" and bielongs to package "com.dev2.rest4j" like at example below (see drawing 3).
 
 `<web-app>`
 
