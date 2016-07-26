@@ -58,21 +58,25 @@ At the Drawing 1 represented example of using new functional abilities of the fr
 **Drawing 2 - Example of configuraion xml file.**
 As for web.xml file, so to add framework in your project you have to specify framework's servlet that called "DispatcherManager" and bielongs to package "com.dev2.rest4j" like at example below (see drawing 3). 
 
-`<servlet>`
+`<web-app>`
 
-    `<servlet-name>ExampleServlet</servlet-name>`
+    `<servlet>`
 
-    `<servlet-class>com.dev2.rest4j.DispatcherManager</servlet-class>`
+        `<servlet-name>servletmain</servlet-name>`
 
-`</servlet>`
+        `<servlet-class>ua.com.as.DispatcherServlet</servlet-class>`
 
-`<servlet-mapping>`
+    `</servlet>`
 
-     `<servlet-name>ExampleServlet</servlet-name>`
+    `<servlet-mapping>`
 
-     `<url-pattern>examplePath/*</url-pattern>`
+        `<servlet-name>servletmain</servlet-name>`
 
-`</servlet-mapping>`
+        `<url-pattern>/*</url-pattern>`
+
+    `</servlet-mapping>`
+
+`</web-app>`
 
 **Drawing 3 - web.xml parameters.**
 Follow the instructions above you can add rest4j framework to project.
