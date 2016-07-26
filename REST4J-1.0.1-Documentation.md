@@ -27,7 +27,7 @@ Framework integration is provided by include REST4J servlet into projects web.xm
 `}`
 
 **Drawing 1 - Example of using annotation**
-At the Drawing 1 represented example of using new functional abilities of the framework (since version 1.1.0) this is about @PathParam and @QueryParam. These parameters are comfortable tool for development that may be used in more complicated projects requiring to use parameters into queries.   
+At the Drawing 1 represented example of using new functional abilities of the framework.   
 
 `<configuration>`
 
