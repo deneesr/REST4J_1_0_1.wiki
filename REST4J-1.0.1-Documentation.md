@@ -25,25 +25,27 @@ At the Drawing 1 represented example of using new functional abilities of the fr
 
 `<configuration>`
 
-    `<auto-scan packages="com.ua.example.controllers"/>`
+    `<auto-scan packages="ua.com.as.service.controller1, ua.com.as.service.controller2"/>`
 
-      `<controller fullClassName="com.ua.as.example.controllers.ExampleController">`
+    `<controller fullClassName="ua.com.as.service.ControllerClassTest">`
 
-        `<query path="/examplePath/{id}" http_methods="GET">`
+        `<rest path="/getTest" action="GET">`
 
-          `<method_name>example</method_name>`
+            `<method name="getTest">`
 
-             `<parameter paramtype="path">`
+            `</method>`
 
-                 `<name>id</name>`
+        `</rest>`
 
-                 `<type>int</type>`
+        `<rest path="/postTest" action="POST">`
 
-             `</parameter>`
+            `<method name="postTest">`
 
-        `</query>`
+            `</method>`
 
-      `</controller>`
+        `</rest>`
+
+     `</controller>`
 
 `</configuration>`
 
