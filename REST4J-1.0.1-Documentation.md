@@ -6,17 +6,23 @@ Framework integration is provided by include REST4J servlet into projects web.xm
 
 `@Controller`
 
-`public class AnnotatedExampleController {`
+`public class ControllerAnnotationClassTest {`
 
-`@Path(value = "/getTest", methods = {"GET"})`
+    `@Path(value = "/getTest", methods = {"GET"})`
 
-      `public String getTest(HttpServletRequest request) {`
+    `public String getTest(HttpServletRequest request) {`
 
-                  `/some logic`
+        `return "Hello GET";`
 
-                `return "test result";`
+    `}`
 
-                `}`
+    `@Path(value = "/getPost", methods = {"POST"})`
+
+    `public String getPost(HttpServletRequest request) {`
+
+        `return "Hello POST";`
+
+    `}`
 
 `}`
 
